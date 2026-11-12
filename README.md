@@ -13,7 +13,7 @@ Financial data was collected with the [`simfin`](https://www.simfin.com) Python 
 | Balance sheet | Assets, liabilities, equity, debt, inventories | `balance.csv` |
 | Cash flow statement | Operating cash flow, CapEx | `cashflow.csv` |
 | Share prices | Daily close and adjusted close | `prices.csv` |
-| Companies | Ticker, company name, sector, industry | `companies.csv` |
+
 
 ## Financial Ratios Used
 The ratios are used in three main approaches:
@@ -49,11 +49,8 @@ The ratios are used in three main approaches:
 
 | Category | Company Names |
 |---|---|
-| Retail | Walmart Inc., Target Corporation, The Kroger Co., The Home Depot, Inc., Lowe's Companies, Inc., Dollar General Corporation, Dollar Tree, Inc., Best Buy Co., Inc. |
-| Technology | Intel Corporation |
-| E-commerce | Amazon.com, Inc. |
+| Retail | Walmart Inc., Target Corporation, The Kroger Co., The Home Depot, Inc., Lowe's Companies, Inc., Dollar General Corporation, Dollar Tree, Inc., Best Buy Co., Inc., Amazon.com, Inc. |
 | Energy | Exxon Mobil Corporation, Chevron Corporation, ConocoPhillips, SLB Limited, Phillips 66 |
-| Consumer Staples | The Coca-Cola Company, PepsiCo, Inc., Colgate-Palmolive Company, Mondelez International, Inc. |
-| Financial Services | Aon plc |
+| Consumer Goods | The Coca-Cola Company, PepsiCo, Inc., Colgate-Palmolive Company, Mondelez International, Inc. |
 
 ## Project Structure
