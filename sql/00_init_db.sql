@@ -98,42 +98,7 @@ BEGIN
         ROWTERMINATOR = '0x0a',
         KEEPNULLS,
         TABLOCK
-    );
-    
-
-
-    /**
-    ========================================================================
-                                Companies
-    ========================================================================
-    **/
-
-    IF OBJECT_ID(N'dbo.tb_companies', N'U') IS NOT NULL
-        DROP TABLE dbo.tb_companies;
-   
-
-    CREATE TABLE dbo.tb_companies (
-        [Ticker] VARCHAR(10) NULL,
-        [Company Name] VARCHAR(100) NULL,
-        [Sector] VARCHAR(100) NULL,
-        [Industry] VARCHAR(100) NULL,
-        [End of financial year (month)] INT NULL
-    );
-   
-
-    BULK INSERT dbo.tb_companies
-    FROM 'D:\Analysis-of-the-Financial-Stability-of-Companies-in-the-S-P-500\dataset\processed\companies_cleaned.csv'
-    WITH (
-        FORMAT = 'CSV',
-        FIRSTROW = 2,
-        FIELDQUOTE = '"',
-        CODEPAGE = '65001',
-        ROWTERMINATOR = '0x0a',
-        KEEPNULLS,
-        TABLOCK
-    );
-    
-
+    );     
 
     /**
     ========================================================================

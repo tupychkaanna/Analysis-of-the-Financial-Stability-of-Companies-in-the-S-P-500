@@ -256,7 +256,7 @@ FROM vw_views
 
 GO
 
-SELECT *
+SELECT TOP 50 *
 FROM vw_shares;
 
 GO

@@ -1,21 +1,19 @@
-Ticker,Company Name,Sector,Industry,End of financial year (month)
-AMZN,AMAZON COM INC,Consumer Cyclical,Retail - Apparel & Specialty,12
-AON,Aon plc,Financial Services,"Brokers, Exchanges & Other",12
-BBY,BEST BUY CO INC,Consumer Cyclical,Retail - Apparel & Specialty,1
-CL,COLGATE PALMOLIVE CO,Consumer Defensive,Consumer Packaged Goods,12
-COP,ConocoPhillips,Energy,Oil & Gas - E&P,12
-CVX,CHEVRON CORP,Energy,Oil & Gas - Integrated,12
-DG,DOLLAR GENERAL CORP,Consumer Defensive,Retail - Defensive,1
-DLTR,Dollar Tree,Consumer Defensive,Retail - Defensive,1
-HD,HOME DEPOT INC,Consumer Cyclical,Retail - Apparel & Specialty,1
-INTC,INTEL CORP,Technology,Semiconductors,12
-KO,COCA COLA CO,Consumer Defensive,Beverages - Non-Alcoholic,12
-KR,KROGER CO,Consumer Defensive,Retail - Defensive,1
-LOW,LOWES COMPANIES INC,Consumer Cyclical,Retail - Apparel & Specialty,1
-MDLZ,Mondelez International,Consumer Defensive,Consumer Packaged Goods,12
-PEP,PEPSICO INC,Consumer Defensive,Beverages - Non-Alcoholic,12
-PSX,Phillips 66,Energy,Oil & Gas - Refining & Marketing,12
-SLB,SCHLUMBERGER LIMITED/NV,Energy,Oil & Gas - Services,12
-TGT,TARGET CORP,Consumer Defensive,Retail - Defensive,1
-WMT,Walmart Inc,Consumer Defensive,Retail - Defensive,1
-XOM,EXXON MOBIL CORP,Energy,Oil & Gas - Integrated,12
+Ticker,Company Name,End of financial year (month)
+AMZN,AMAZON COM INC,12
+BBY,BEST BUY CO INC,1
+CL,COLGATE PALMOLIVE CO,12
+COP,ConocoPhillips,12
+CVX,CHEVRON CORP,12
+DG,DOLLAR GENERAL CORP,1
+DLTR,Dollar Tree,1
+HD,HOME DEPOT INC,1
+KO,COCA COLA CO,12
+KR,KROGER CO,1
+LOW,LOWES COMPANIES INC,1
+MDLZ,Mondelez International,12
+PEP,PEPSICO INC,12
+PSX,Phillips 66,12
+SLB,SCHLUMBERGER LIMITED/NV,12
+TGT,TARGET CORP,1
+WMT,Walmart Inc,1
+XOM,EXXON MOBIL CORP,12
