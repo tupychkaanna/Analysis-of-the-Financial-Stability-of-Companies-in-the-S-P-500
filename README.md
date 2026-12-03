@@ -2,6 +2,18 @@
 Analysis of 20 S&P 500 companies from the Retail, Technology, Energy and Consumer Goods sectors.  
 Data processing, calculation of financial ratios, pattern discovery, and comparison of companies’ financial condition based on five years of financial statements, using SQL and Python. Creation of an interactive Power BI dashboard to visualize the insights.
 
+## Dashboard
+
+![Liquidity dashboard](images/dashboard-1.png)
+
+![Profitabillity dashboard](images//dashboard-2.png)
+
+![Leverage dashboard](images//dashboard-3.png)
+
+![Efficiency dashboard](images//dashboard-4.png)
+
+![Market Value dashboard](images//dashboard-5.png)
+
 ## Data Source
 
 ### Where the data comes from
@@ -54,3 +66,38 @@ The ratios are used in three main approaches:
 | Consumer Goods | The Coca-Cola Company, PepsiCo, Inc., Colgate-Palmolive Company, Mondelez International, Inc. |
 
 ## Project Structure
+
+```text
+Analysis-of-the-Financial-Stability-of-Companies-in-the-S-P-500/
+├── dataset/
+│   ├── processed/                  # Cleaned datasets ready for analysis
+│   │   ├── balance_cleaned.csv
+│   │   ├── cashflow_cleaned.csv
+│   │   ├── companies_cleaned.csv
+│   │   ├── income_cleaned.csv
+│   │   └── prices_cleaned.csv
+│   └── raw/                        # Original raw data files
+│       ├── balance.csv
+│       ├── cashflow.csv
+│       ├── companies.csv
+│       ├── income.csv
+│       └── prices.csv
+├── images/                         # Dashboard screenshots and visual assets
+│   ├── dashboard-1.png
+│   ├── dashboard-2.png
+│   ├── dashboard-3.png
+│   ├── dashboard-4.png
+│   ├── dashboard-5.png
+│   └── placeholder
+├── notebooks/                      # Jupyter notebooks for data pipeline and analysis
+│   ├── 01_data_collection.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   ├── 03_eda.ipynb
+│   └── 04_statistical_tests.ipynb
+├── sql/                            # SQL scripts for database setup and financial ratios
+│   ├── 00_init_db.sql
+│   └── 01_ratios.sql
+├── .gitignore
+├── LICENSE
+├── README.md
+└── dashboard.pbix                  # Power BI interactive dashboard
